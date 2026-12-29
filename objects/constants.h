@@ -466,6 +466,7 @@
         int blinkIcon = 0; //Used to make blink the animatronics's icons.
 
         int animatronicsPresenceOnCamera[6] = {0,0,0,0,0,0}; //Freddy, Bonnie, Chica, foxy, GF, Sparky
+        int animatronicsPresenceOnCameraOLD[6];
 
         /*
     
