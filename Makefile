@@ -104,4 +104,4 @@ vag/freddy1short.vag \
 vag/freddy2short.vag\
 vag/CameraGlitching.vag\
 
-include ../common.mk 
+include mips/common.mk 
