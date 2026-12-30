@@ -97,9 +97,8 @@
             <file name="GJFIV.TIM"   type="data" source="tim/GJFIV.TIM"/>
             <file name="FRSNEAK.TIM"   type="data" source="tim/office/FREDDYSNEAK.TIM"/>
             <file name="STATIC.TIM"   type="data" source="tim/STATIC.TIM"/>
-            <file name="OMID.TIM"   type="data" source="tim/office/officeMIDDLE.TIM"/>
-            <file name="OMIDNO.TIM"   type="data" source="tim/office/officeMIDDLEnolight.TIM"/>
-            <!-- <file name="COPY.STR" type="str" source="str/FNAF.str"/> -->
+            <file name="OMID.TIM"   type="data" source="tim/office/officeMIDDLE.tim"/>
+            <file name="OMIDNO.TIM"   type="data" source="tim/office/officeMIDDLEnolight.tim"/>
 
             <dummy sectors="1024"/>
             
